@@ -1,0 +1,25 @@
+# GRID data license protection (AGENTS.md)
+stl-hackathon-2026-grid-starter/
+cloud9-grid-starter/
+cloud9-grid-starter*
+data/
+*.zst
+*.jsonl
+*.csv
+*.parquet
+*.sqlite
+*.duckdb
+*.db
+meta/
+val/
+lol/
+val-ability-supplements/
+derived/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+dist/
+build/

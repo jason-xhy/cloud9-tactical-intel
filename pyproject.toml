@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud9-intel"
+version = "1.0.0"
+description = "Cloud9 x JetBrains Sky's The Limit 2026 — Tactical Intelligence, Map Veto & Draft Studio"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+zstd-legacy = ["zstandard>=0.22"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+cloud9-intel = "cloud9_intel.cli:main"
+cloud9-scout = "cloud9_scout:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
