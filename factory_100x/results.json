@@ -1,0 +1,61 @@
+{
+  "track": "cloud9",
+  "seed": 42,
+  "dataset": {
+    "num_matches": 1000,
+    "num_events": 120000,
+    "num_draft_scenarios": 24,
+    "num_scouting_queries": 120
+  },
+  "bounded_metrics": {
+    "draft_expected_winrate": {
+      "baseline": 0.585902,
+      "factory": 0.585902,
+      "ratio": 1.0,
+      "unit": "win_prob"
+    },
+    "scouting_recommendation_accuracy": {
+      "baseline": 1.0,
+      "factory": 1.0,
+      "ratio": 1.0,
+      "unit": "accuracy"
+    }
+  },
+  "unbounded_metrics": {
+    "match_event_ingestion_throughput": {
+      "baseline": 128089.85,
+      "factory": 26484278.26,
+      "ratio": 206.76,
+      "unit": "events/sec"
+    },
+    "ban_pick_draft_simulation_rate": {
+      "baseline": 112187.58,
+      "factory": 27989568.69,
+      "ratio": 249.49,
+      "unit": "states/sec"
+    },
+    "p99_tactical_scouting_latency_speedup": {
+      "baseline": 13.141713,
+      "factory": 0.007782,
+      "ratio": 1688.73,
+      "unit": "ms (ratio = baseline_p99 / factory_p99)"
+    },
+    "strategy_regression_contract_assertions": {
+      "baseline": 1.0,
+      "factory": 309.0,
+      "ratio": 309.0,
+      "unit": "assertions/run"
+    }
+  },
+  "governance": {
+    "frozen_core_passed": true,
+    "finish_gate_passed": true,
+    "steady_state_passed": true,
+    "ipr_succeeded": true,
+    "km_mttf": 1.0,
+    "admission_verdict": "admitted_pending_owner_approval",
+    "compiled_hyperedges": 48,
+    "metering_allowed": true,
+    "total_assertions": 309
+  }
+}
