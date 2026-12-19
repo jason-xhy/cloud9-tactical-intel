@@ -7,6 +7,7 @@ name = "cloud9-intel"
 version = "1.0.0"
 description = "Cloud9 x JetBrains Sky's The Limit 2026 — Tactical Intelligence, Map Veto & Draft Studio"
 readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.11"
 dependencies = []
 
