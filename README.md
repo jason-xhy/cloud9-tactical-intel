@@ -2,6 +2,8 @@
 
 **Cloud9 x JetBrains Sky's The Limit 2026 Hackathon**
 
+- **60s Demo Video (YouTube)**: https://www.youtube.com/watch?v=6E4DryM2Sxg
+
 An end-to-end esports tactical intelligence, map-veto optimization, and real-time Pick/Ban Draft Studio built on GRID VALORANT & League of Legends match data (2025–2026 seasons).
 
 ## Key Capabilities
